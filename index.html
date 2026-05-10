@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>个人简历 - caoqiqi</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: auto; padding: 20px; background-color: #f4f4f4; }
+        section { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h1, h2 { color: #333; border-bottom: 2px solid #007bff; padding-bottom: 5px; }
+        .profile-img { width: 150px; border-radius: 50%; float: right; margin-left: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: center; }
+        th { background-color: #007bff; color: white; }
+    </style>
+</head>
+<body>
+
+    <section id="basic-info">
+        <img src="https://via.placeholder.com/150" alt="个人照片" class="profile-img">
+        <h1>曹祺祺</h1>
+        <p>联系方式：<a href="mailto:caoqiqi@example.com">caoqiqi@example.com</a></p>
+        
+        <h3>教育经历</h3>
+        <ol>
+            <li>2023 - 至今：中国传媒大学大学 本科在读（电子信息工程）</li>
+            <li>2020 - 2023：XXX高中毕业</li>
+        </ol>
+
+        <h3>技能清单</h3>
+        <ul>
+            <li>嵌入式开发（51单片机、汇编语言）</li>
+            <li>网络协议分析（Wireshark、TCP/IP）</li>
+            <li>编程语言：C语言、HTML/CSS</li>
+            <li>英文水平：四六级通过</li>
+        </ul>
+    </section>
+
+    <section id="schedule">
+        <h2>课程表</h2>
+        <table>
+            <tr>
+                <th>时间</th>
+                <th>周一</th>
+                <th>周二</th>
+                <th>周三</th>
+            </tr>
+            <tr>
+                <td>上午</td>
+                <td rowspan="2">单片机原理</td>
+                <td>计算机网络</td>
+                <td>移动互联原理</td>
+            </tr>
+            <tr>
+                <td>下午</td>
+                <td>(自习)</td>
+                <td>电磁波与电磁场</td>
+            </tr>
+            <tr>
+                <td>晚上</td>
+                <td colspan="3">英语强化</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="portfolio">
+        <h2>作品集与项目</h2>
+        <ul>
+            <li>
+                <strong>嵌入式项目</strong>
+                <ul>
+                    <li><a href="https://github.com" target="_blank">8051 静态数码管显示项目</a></li>
+                    <li>HDB3 编码模拟实现</li>
+                </ul>
+            </li>
+            <li>
+                <strong>行业分析</strong>
+                <ul>
+                    <li><a href="#">2025 中国游戏产业价值链分析报告</a></li>
+                </ul>
+            </li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>给我留言</h2>
+        <form>
+            <label for="interest">感兴趣的方向：</label>
+            <select id="interest" name="interest">
+                <option value="embedded">嵌入式开发</option>
+                <option value="network">网络工程</option>
+                <option value="game">游戏产业研究</option>
+                <option value="test">软件测试</option>
+            </select>
+            <br><br>
+            <label for="message">留言内容：</label><br>
+            <textarea id="message" rows="4" cols="50" placeholder="欢迎交流..."></textarea>
+            <br>
+            <input type="submit" value="提交">
+        </form>
+    </section>
+
+</body>
+</html>
